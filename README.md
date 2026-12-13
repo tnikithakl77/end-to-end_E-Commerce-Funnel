@@ -11,6 +11,8 @@
   <img alt="Status" src="https://img.shields.io/badge/Project-Portfolio%20Demo-brightgreen" />
 </p>
 
+## LIVE : https://end-to-ende-commerce-funnel-ysfbbojuexeryqvrukbpw2.streamlit.app/#customer-segments-rfm
+
 ## Overview
 
 This portfolio project explores how customers move through an e-commerce purchase journey, where conversion is lost, which customers generate value, and which customers may be becoming inactive. It combines a reproducible synthetic dataset, reusable Python analytics, SQL business queries, an optional machine-learning demonstration, and an interactive Streamlit dashboard.
@@ -59,53 +61,6 @@ This portfolio project explores how customers move through an e-commerce purchas
     └── test_analytics.py      # Analytics unit tests
 ```
 
-## Run locally
-
-### 1. Clone the repository
-
-```bash
-git clone https://github.com/tnikithakl77/end-to-end_E-Commerce-Funnel.git
-cd end-to-end_E-Commerce-Funnel
-```
-
-### 2. Create and activate a virtual environment
-
-**Windows (PowerShell):**
-
-```powershell
-python -m venv .venv
-.venv\Scripts\Activate.ps1
-```
-
-**macOS / Linux:**
-
-```bash
-python3 -m venv .venv
-source .venv/bin/activate
-```
-
-### 3. Install dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
-### 4. Generate the sample data
-
-```bash
-python scripts/generate_data.py
-```
-
-The generator creates the CSV files in `data/`. The dashboard can also generate sample data automatically when those files are absent in its supported deployment setup.
-
-### 5. Launch the dashboard
-
-```bash
-streamlit run app.py
-```
-
-Open the local address shown in the terminal, typically `http://localhost:8501`.
-
 ## Dataset
 
 The generator creates four related CSV files:
@@ -142,16 +97,6 @@ The dashboard's churn indicator is a **rule-based inactivity heuristic**, not a 
 ```bash
 pytest
 ```
-
-## Deploy on Streamlit Community Cloud
-
-1. Push the repository to GitHub.
-2. Sign in at [Streamlit Community Cloud](https://share.streamlit.io/).
-3. Select **Create app** / **Deploy an app** and choose this repository.
-4. Set the branch to `main` and the main file path to `app.py`.
-5. Click **Deploy** and wait for the app to build.
-
-For additional deployment notes and troubleshooting, see [`DEPLOY.md`](DEPLOY.md).
 
 ## Business questions explored
 
