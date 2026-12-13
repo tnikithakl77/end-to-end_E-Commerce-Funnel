@@ -1,6 +1,7 @@
 import streamlit as st
 import pandas as pd
 import plotly.express as px
+import runpy
 from src.data_loader import load_data
 from src.analytics import funnel_metrics, rfm_table, cohort_retention, customer_churn_table
 
@@ -18,8 +19,9 @@ st.caption('E-commerce funnel • Customer value • Retention • Churn | Synth
 try:
     customers, events, orders, items = load_data()
 except FileNotFoundError:
-    st.warning('Dataset not found. Run: python scripts/generate_data.py')
-    st.stop()
+    # Streamlit Community Cloud starts from a clean checkout; create demo data on first run.
+    runpy.run_path('scripts/generate_data.py')
+    customers, events, orders, items = load_data()
 
 date_min, date_max = events.event_time.min().date(), events.event_time.max().date()
 with st.sidebar:
