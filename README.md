@@ -118,6 +118,3 @@ pytest
 
 **Portfolio project by Nikitha** — demonstrating practical skills in data analytics, SQL querying, Python data processing, customer segmentation, and dashboard development.
 
-## License
-
-No license has been specified yet. If you plan to allow reuse or contributions, add an open-source license file and select a license appropriate for your project.
